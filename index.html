@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tes IQ Online</title>
+  <link rel="stylesheet" href="iqtest.css">
+</head>
+<body>
+  <div class="quiz-page">
+    <header class="hero">
+      <h1>Tes IQ Resmi</h1>
+      <p>Jawab semua 20 soal untuk melihat skor IQ kamu. Soal ke-20 adalah pertanyaan khusus.</p>
+      <button id="startButton" class="start-button">Mulai Test IQ</button>
+    </header>
+
+    <form id="iqForm" class="quiz-form hidden">
+      <ol class="questions">
+        <li>
+          <label>1. 2, 4, 6, 8, ?</label>
+          <div class="options">
+            <label><input type="radio" name="q1" value="10"> 10</label>
+            <label><input type="radio" name="q1" value="11"> 11</label>
+            <label><input type="radio" name="q1" value="12"> 12</label>
+            <label><input type="radio" name="q1" value="14"> 14</label>
+          </div>
+        </li>
+        <li>
+          <label>2. 1, 2, 4, 8, ?</label>
+          <div class="options">
+            <label><input type="radio" name="q2" value="10"> 10</label>
+            <label><input type="radio" name="q2" value="12"> 12</label>
+            <label><input type="radio" name="q2" value="14"> 14</label>
+            <label><input type="radio" name="q2" value="16"> 16</label>
+          </div>
+        </li>
+        <li>
+          <label>3. 3, 6, 9, 12, ?</label>
+          <div class="options">
+            <label><input type="radio" name="q3" value="14"> 14</label>
+            <label><input type="radio" name="q3" value="15"> 15</label>
+            <label><input type="radio" name="q3" value="16"> 16</label>
+            <label><input type="radio" name="q3" value="18"> 18</label>
+          </div>
+        </li>
+        <li>
+          <label>4. 5, 10, 20, 40, ?</label>
+          <div class="options">
+            <label><input type="radio" name="q4" value="60"> 60</label>
+            <label><input type="radio" name="q4" value="70"> 70</label>
+            <label><input type="radio" name="q4" value="80"> 80</label>
+            <label><input type="radio" name="q4" value="90"> 90</label>
+          </div>
+        </li>
+        <li>
+          <label>5. 2, 3, 5, 7, 11, ?</label>
+          <div class="options">
+            <label><input type="radio" name="q5" value="12"> 12</label>
+            <label><input type="radio" name="q5" value="13"> 13</label>
+            <label><input type="radio" name="q5" value="14"> 14</label>
+            <label><input type="radio" name="q5" value="15"> 15</label>
+          </div>
+        </li>
+        <li>
+          <label>6. 14 : 7 = 16 : ?</label>
+          <div class="options">
+            <label><input type="radio" name="q6" value="6"> 6</label>
+            <label><input type="radio" name="q6" value="7"> 7</label>
+            <label><input type="radio" name="q6" value="8"> 8</label>
+            <label><input type="radio" name="q6" value="9"> 9</label>
+          </div>
+        </li>
+        <li>
+          <label>7. Mana yang paling berbeda?</label>
+          <div class="options">
+            <label><input type="radio" name="q7" value="kuda"> Kuda</label>
+            <label><input type="radio" name="q7" value="kelinci"> Kelinci</label>
+            <label><input type="radio" name="q7" value="ayam"> Ayam</label>
+            <label><input type="radio" name="q7" value="sapi"> Sapi</label>
+          </div>
+        </li>
+        <li>
+          <label>8. Sekretaris memiliki 5 surat, ia menaruh 2 di laci A, 3 di laci B. Berapa laci yang terpakai?</label>
+          <div class="options">
+            <label><input type="radio" name="q8" value="1"> 1</label>
+            <label><input type="radio" name="q8" value="2"> 2</label>
+            <label><input type="radio" name="q8" value="3"> 3</label>
+            <label><input type="radio" name="q8" value="5"> 5</label>
+          </div>
+        </li>
+        <li>
+          <label>9. Jika semua A adalah B, dan semua B adalah C, maka semua A adalah?</label>
+          <div class="options">
+            <label><input type="radio" name="q9" value="A"> A</label>
+            <label><input type="radio" name="q9" value="B"> B</label>
+            <label><input type="radio" name="q9" value="C"> C</label>
+            <label><input type="radio" name="q9" value="tidak"> Tidak pasti</label>
+          </div>
+        </li>
+        <li>
+          <label>10. Apa angka berikutnya dalam pola? 4, 9, 16, 25, ?</label>
+          <div class="options">
+            <label><input type="radio" name="q10" value="30"> 30</label>
+            <label><input type="radio" name="q10" value="35"> 35</label>
+            <label><input type="radio" name="q10" value="36"> 36</label>
+            <label><input type="radio" name="q10" value="40"> 40</label>
+          </div>
+        </li>
+        <li>
+          <label>11. Jika saya punya 6 apel dan saya mengambil 4, berapa yang tersisa?</label>
+          <div class="options">
+            <label><input type="radio" name="q11" value="2"> 2</label>
+            <label><input type="radio" name="q11" value="4"> 4</label>
+            <label><input type="radio" name="q11" value="6"> 6</label>
+            <label><input type="radio" name="q11" value="10"> 10</label>
+          </div>
+        </li>
+        <li>
+          <label>12. Mana yang bukan anggota kelompok?</label>
+          <div class="options">
+            <label><input type="radio" name="q12" value="kucing"> Kucing</label>
+            <label><input type="radio" name="q12" value="anjing"> Anjing</label>
+            <label><input type="radio" name="q12" value="ikan"> Ikan</label>
+            <label><input type="radio" name="q12" value="sapi"> Sapi</label>
+          </div>
+        </li>
+        <li>
+          <label>13. Pilih jawaban yang melengkapi: A, C, E, G, ?</label>
+          <div class="options">
+            <label><input type="radio" name="q13" value="H"> H</label>
+            <label><input type="radio" name="q13" value="I"> I</label>
+            <label><input type="radio" name="q13" value="J"> J</label>
+            <label><input type="radio" name="q13" value="K"> K</label>
+          </div>
+        </li>
+        <li>
+          <label>14. 100 dibagi 5 adalah?</label>
+          <div class="options">
+            <label><input type="radio" name="q14" value="15"> 15</label>
+            <label><input type="radio" name="q14" value="18"> 18</label>
+            <label><input type="radio" name="q14" value="20"> 20</label>
+            <label><input type="radio" name="q14" value="25"> 25</label>
+          </div>
+        </li>
+        <li>
+          <label>15. Jika bahasa = kata, maka musik = ?</label>
+          <div class="options">
+            <label><input type="radio" name="q15" value="warna"> Warna</label>
+            <label><input type="radio" name="q15" value="nada"> Nada</label>
+            <label><input type="radio" name="q15" value="gerak"> Gerak</label>
+            <label><input type="radio" name="q15" value="ritme"> Ritme</label>
+          </div>
+        </li>
+        <li>
+          <label>16. Pilih angka yang berbeda: 12, 24, 36, 49</label>
+          <div class="options">
+            <label><input type="radio" name="q16" value="12"> 12</label>
+            <label><input type="radio" name="q16" value="24"> 24</label>
+            <label><input type="radio" name="q16" value="36"> 36</label>
+            <label><input type="radio" name="q16" value="49"> 49</label>
+          </div>
+        </li>
+        <li>
+          <label>17. Jika 2 + 3 = 10 dan 4 + 5 = 18, maka 6 + 2 = ?</label>
+          <div class="options">
+            <label><input type="radio" name="q17" value="16"> 16</label>
+            <label><input type="radio" name="q17" value="20"> 20</label>
+            <label><input type="radio" name="q17" value="24"> 24</label>
+            <label><input type="radio" name="q17" value="28"> 28</label>
+          </div>
+        </li>
+        <li>
+          <label>18. Pilih kata yang paling cocok: MATAHARI, BULAN, BINTANG, ?</label>
+          <div class="options">
+            <label><input type="radio" name="q18" value="awan"> Awan</label>
+            <label><input type="radio" name="q18" value="planet"> Planet</label>
+            <label><input type="radio" name="q18" value="pohon"> Pohon</label>
+            <label><input type="radio" name="q18" value="awanmalam"> Awan Malam</label>
+          </div>
+        </li>
+        <li>
+          <label>19. Mana yang bukan angka genap?</label>
+          <div class="options">
+            <label><input type="radio" name="q19" value="18"> 18</label>
+            <label><input type="radio" name="q19" value="21"> 21</label>
+            <label><input type="radio" name="q19" value="26"> 26</label>
+            <label><input type="radio" name="q19" value="32"> 32</label>
+          </div>
+        </li>
+        <li>
+          <label>20. Ini adalah waifu paling cantik di dunia.</label>
+          <img src="https://i.pinimg.com/736x/22/53/55/22535525400ccfbe01e569820ed3ebde.jpg" alt="Waifu" class="question-image">
+          <div class="options">
+            <label><input type="radio" name="q20" value="yes"> Iya</label>
+            <label><input type="radio" name="q20" value="no"> Tidak</label>
+          </div>
+        </li>
+      </ol>
+
+      <div class="navigation">
+        <div class="progress">Soal ke <span id="currentQuestion">1</span> dari 20</div>
+        <button type="button" id="nextButton" class="nav-button">Berikutnya</button>
+      </div>
+
+      <button type="submit" class="submit-button hide-element">Lihat IQ Saya</button>
+    </form>
+  </div>
+  <script src="iqtest.js"></script>
+</body>
+</html>
